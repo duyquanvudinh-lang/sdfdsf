@@ -1,0 +1,6 @@
+{
+  "name": "Minh Trí AI",
+  "description": "Ứng dụng trợ lý chatbot AI tiếng Việt hỗ trợ streaming, Markdown, tô màu cú pháp, lưu lịch sử hội thoại và chế độ suy luận nâng cao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
